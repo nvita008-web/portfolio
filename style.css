@@ -423,3 +423,34 @@ a:focus {
         gap: 16px;
     }
 }
+
+:root {
+    --navy: #526B80;
+    --ink: #343D46;
+    --gray-text: #343D46;
+    --gray-line: #DED8CD;
+    --gray-bg: #DED8CD;
+    --page-bg: #F5F2EB;
+    --card-bg: #FCFAF6;
+    --max-width: 1200px;
+}
+
+body {
+    background: var(--page-bg);
+}
+
+.card,
+.skill-card {
+    background: var(--card-bg);
+}
+
+.card.current-work {
+    background: var(--gray-line);
+    border-color: var(--gray-line);
+}
+
+.card-body .caption,
+.pub-note,
+.contact-links .sep {
+    color: var(--navy);
+}
