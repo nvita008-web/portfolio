@@ -414,3 +414,28 @@ a:focus {
         grid-template-columns: 1fr;
     }
 }
+/* Consistent introduction styling */
+
+#intro {
+    padding: 32px 0 0;
+}
+
+#intro p,
+.hero .intro {
+    max-width: 850px;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--gray-text);
+    margin: 0 0 18px;
+}
+
+#intro h1 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+#intro h2 {
+    font-size: 1.25rem;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
