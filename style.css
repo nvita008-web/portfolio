@@ -539,3 +539,48 @@ section[id] {
     color: var(--gray-text);
     margin: 0;
 }
+/* Personal profile photo */
+
+.hero-content {
+    display: flow-root;
+}
+
+.profile-photo {
+    float: right;
+    width: 280px;
+    margin: 0 0 20px 32px;
+}
+
+.profile-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 10px;
+}
+
+.profile-photo figcaption {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: var(--gray-text);
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* Mobile profile photo */
+
+@media (max-width: 640px) {
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .profile-photo {
+        float: none;
+        order: 1;
+        width: 100%;
+        max-width: 280px;
+        margin: 20px auto 0;
+    }
+}
