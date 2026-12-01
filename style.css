@@ -125,6 +125,39 @@ a:focus {
     margin-top: auto;
     padding-top: 12px;
 }
+
+/* Currently working on */
+
+.current-work {
+    background: #f5f8fc;
+    border-color: #c5d5e5;
+}
+
+.current-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--gray-text);
+    margin-bottom: 12px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #36a269;
+    border-radius: 50%;
+}
+
+.current-work h3 {
+    color: var(--navy);
+}
+
+.current-work .caption {
+    margin-top: 16px;
+}
+
 /* Project cards */
 
 .card {
