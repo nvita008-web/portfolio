@@ -576,11 +576,9 @@ section[id] {
         flex-direction: column;
     }
 
-    .profile-photo {
-        float: none;
-        order: 1;
-        width: 100%;
-        max-width: 280px;
-        margin: 20px auto 0;
-    }
+.profile-photo {
+    float: right;
+    width: 180px;
+    margin: 0 0 12px 24px;
+}
 }
