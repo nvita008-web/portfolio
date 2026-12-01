@@ -101,146 +101,269 @@ My expertise is in physics-based molecular modeling and
       <h2>Selected Work</h2>
       <div class="card-grid">
 
-        <article class="card">
-          <div class="card-media">
-            <video autoplay muted loop playsinline poster="images/IRC_warhead.png">
-              <source src="videos/covalent.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="card-body">
-            <h3>Understanding protein-mediated covalent inhibition of KRAS G12D (Science, 2025)</h3>
-            <p></p>Using molecular dynamics and QM/MM, I investigated how cyclophilin A-mediated ligand preorganization facilitates covalent engagement of KRAS G12D. Our calculations demonstrated that the protein environment substantially lowers the reaction barrier, corresponding to an approximately 3,000-fold predicted rate enhancement.
+    
+<!-- KRAS G12D -->
+<article class="card">
+    <div class="card-media">
+        <video autoplay muted loop playsinline poster="images/IRC_warhead.png">
+            <source src="videos/covalent.mp4" type="video/mp4">
+        </video>
+    </div>
 
-            The image illustrates covalent bond formation along the calculated reaction coordinate.
+    <div class="card-body">
+        <h3>Protein-mediated covalent inhibition of KRAS G12D</h3>
 
-            <h4></h4>Weller et al., Science (2025).</h4> </p>
-          </div>
-        </article>
-
-        <div class="card">
-    <h3>Free-energy calculations to investigate drug resistance</h3>
-
-    <p>
-        Developed and benchmarked a thermodynamic integration 
-        workflow to guide molecular design against binding-site 
-        mutations.
-    </p>
-
-    <details class="card-details">
-        <summary></summary>
+        <p class="caption">Science, 2025</p>
 
         <p>
-            To understand how binding-site mutations influence 
-            ligand affinity, I initially explored docking and 
-            molecular dynamics before recognizing that these 
-            methods could not provide the quantitative insights 
-            needed to guide molecular design.
+            Investigated how protein-mediated ligand preorganization
+            facilitates covalent inhibition of KRAS G12D, revealing an
+            approximately 3,000-fold predicted reaction rate enhancement.
         </p>
+
+        <details class="card-details">
+            <summary></summary>
+
+            <p>
+                Using molecular dynamics and QM/MM, I investigated how
+                cyclophilin A-mediated ligand preorganization facilitates
+                covalent engagement of KRAS G12D. Our calculations
+                demonstrated that the protein environment substantially
+                lowers the reaction barrier.
+            </p>
+
+            <p>
+                The animation illustrates covalent bond formation along
+                the calculated reaction coordinate.
+            </p>
+
+            <p class="caption">
+                Weller et al., Science (2025).
+            </p>
+        </details>
+    </div>
+</article>
+
+
+<!-- Free-energy calculations -->
+<article class="card">
+    <div class="card-body">
+        <h3>Free-energy calculations &amp; drug resistance</h3>
 
         <p>
-            I developed and benchmarked a thermodynamic integration 
-            (TI) protocol, optimizing lambda spacing, sampling, 
-            and convergence while balancing computational cost 
-            against medicinal chemistry design timelines.
+            Developed and benchmarked a thermodynamic integration
+            workflow to guide molecular design against
+            binding-site mutations.
         </p>
+
+        <details class="card-details">
+            <summary></summary>
+
+            <p>
+                To understand how binding-site mutations influence
+                ligand affinity, I initially explored docking and
+                molecular dynamics before recognizing that these
+                methods could not provide the quantitative insights
+                needed to guide molecular design.
+            </p>
+
+            <p>
+                I developed and benchmarked a thermodynamic integration
+                (TI) protocol, optimizing lambda spacing, sampling,
+                and convergence while balancing computational cost
+                against medicinal chemistry design timelines.
+            </p>
+
+            <p>
+                This work focused on making rigorous free-energy
+                calculations practical for prospective drug design.
+            </p>
+        </details>
+    </div>
+</article>
+
+
+<!-- FMO -->
+<article class="card">
+    <div class="card-body">
+        <h3>FMO-guided molecular design</h3>
 
         <p>
-            This work focused on making rigorous free-energy 
-            calculations practical for prospective drug design.
+            Established a fragment molecular orbital (FMO) analysis
+            workflow that guided medicinal chemistry design decisions
+            and contributed to improvements in covalent efficiency.
         </p>
-    </details>
-</div>
 
-        <article class="card">
-          <div class="card-body">
-            <h3>Integrating computational interaction analysis into molecular design</h3>
-            <p>
-            Faced with a challenging optimization problem, I established a
-            fragment molecular orbital (FMO) analysis workflow to identify
-            opportunities to improve non-covalent protein-ligand interactions.
-            Working closely with an external computational partner and medicinal
-            chemists, I translated these calculations into actionable design
-            hypotheses, prioritized growth vectors, and guided library enumeration
-            while accounting for synthetic feasibility and physicochemical
-            properties. This workflow became part of the iterative design-make-test-analyze
-            cycle and contributed to improvements in covalent efficiency.
-            </p>
-          </div>
-        </article>
+        <details class="card-details">
+            <summary></summary>
 
-        <article class="card">
-          <div class="card-body">
-            <h3>Scientific technology evaluation &amp; integration</h3>
             <p>
-            I worked directly with external technology providers and CROs
-            to benchmark emerging computational methods, evaluate sampling
-            and accuracy limitations, and determine their suitability for
-            challenging drug discovery programs. My focus was on identifying
-            technologies that could provide meaningful scientific value
-            and be integrated into existing discovery workflows.
+                Faced with a challenging optimization problem, I
+                established an FMO analysis workflow to identify
+                opportunities to improve non-covalent protein-ligand
+                interactions.
             </p>
-        </div>
-        </article>
 
-        <article class="card">
-          <div class="card-body">
-            <h3>AI-enabled generative molecular design</h3>
             <p>
-              I developed an end-to-end molecular design pipeline using
-              REINVENT4, RDKit, and AutoDock Vina to explore transfer learning
-              and reinforcement learning. Across four reinforcement learning
-              campaigns, I generated over 14,000 unique molecules and evaluated
-              chemical diversity, predicted binding, and the limitations of
-              scoring-driven optimization.
+                Working closely with an external computational partner
+                and medicinal chemists, I translated these calculations
+                into actionable design hypotheses, prioritized growth
+                vectors, and guided library enumeration while accounting
+                for synthetic feasibility and physicochemical properties.
             </p>
-            <p class="card-link">
-              <a href="https://github.com/nvita008-web/hiv-protease-cadd-pipeline"
+
+            <p>
+                This workflow became part of the iterative
+                design-make-test-analyze cycle and contributed to
+                improvements in covalent efficiency.
+            </p>
+        </details>
+    </div>
+</article>
+
+
+<!-- Technology evaluation -->
+<article class="card">
+    <div class="card-body">
+        <h3>Scientific technology evaluation &amp; integration</h3>
+
+        <p>
+            Benchmarked emerging computational technologies to
+            assess their scientific reliability, domain of
+            applicability, and value to drug discovery workflows.
+        </p>
+
+        <details class="card-details">
+            <summary></summary>
+
+            <p>
+                I worked directly with external technology providers
+                and CROs to benchmark emerging computational methods,
+                evaluate sampling and accuracy limitations, and
+                determine their suitability for challenging drug
+                discovery programs.
+            </p>
+
+            <p>
+                My focus was on identifying technologies that could
+                provide meaningful scientific value and be integrated
+                into existing discovery workflows.
+            </p>
+        </details>
+    </div>
+</article>
+
+
+<!-- Generative molecular design -->
+<article class="card">
+    <div class="card-body">
+        <h3>AI-enabled generative molecular design</h3>
+
+        <p>
+            Developed an end-to-end generative molecular design
+            pipeline, generating over 14,000 unique molecules
+            and investigating the limitations of scoring-driven
+            optimization.
+        </p>
+
+        <details class="card-details">
+            <summary></summary>
+
+            <p>
+                I developed a molecular design pipeline using
+                REINVENT4, RDKit, and AutoDock Vina to explore
+                transfer learning and reinforcement learning.
+            </p>
+
+            <p>
+                Across four reinforcement learning campaigns,
+                I generated over 14,000 unique molecules and
+                evaluated chemical diversity, predicted binding,
+                and the limitations of scoring-driven optimization.
+            </p>
+        </details>
+
+        <p class="card-link">
+            <a href="https://github.com/nvita008-web/hiv-protease-cadd-pipeline"
                target="_blank" rel="noopener">
                 View GitHub repository &rarr;
-              </a>
-            </p>
-          </div>
-        </article>
+            </a>
+        </p>
+    </div>
+</article>
 
-        <article class="card">
-          <div class="card-body">
-            <h3>Scientific reasoning &amp; AI evaluation</h3>
+
+<!-- Scientific AI -->
+<article class="card">
+    <div class="card-body">
+        <h3>Scientific reasoning &amp; AI evaluation</h3>
+
+        <p>
+            Develop computational chemistry benchmarks to evaluate
+            the scientific accuracy, reasoning capabilities, and
+            limitations of AI models.
+        </p>
+
+        <details class="card-details">
+            <summary></summary>
+
             <p>
-             I develop computational chemistry benchmarks to evaluate
-             the scientific accuracy and reasoning capabilities of AI models.
-            My work involves designing complex scientific problems,
-            independently validating reference answers, developing weighted
-            evaluation rubrics, and identifying limitations in model reasoning.
-           </p>
-          </div>
-        </article>
-        
-        <article class="card">
-          <div class="card-body">
-            <h3>From scientific problem to production application</h3>
-            <p>
-            I founded Centerline Equine Nutrition and developed a scientific
-            web application to make evidence-based equine diet formulation
-            more accessible. Using AI-assisted development, I built and deployed
-            a subscription-based platform integrating a structured nutritional
-            database, an LLM-powered data-extraction pipeline, and interactive
-            scientific analysis tools. I independently validate the underlying
-            data and calculations against scientific literature and established
-            nutritional requirements. I continue to refine the application
-            based on customer feedback, scientific accuracy, and usability.
+                My work involves designing complex scientific
+                problems, independently validating reference answers,
+                developing weighted evaluation rubrics, and identifying
+                limitations in model reasoning.
             </p>
-            <p class="card-link">
-              <a href="https://www.centerlinenutritionlab.com/"
-                 target="_blank" rel="noopener">
-                  Explore Centerline Nutrition Lab &rarr;
-              </a>
-            </p>          
-          </div>
-        </article>
+        </details>
+    </div>
+</article>
+
+
+<!-- Centerline -->
+<article class="card">
+    <div class="card-body">
+        <h3>From scientific problem to production application</h3>
+
+        <p>
+            Founded Centerline Equine Nutrition and built a
+            subscription-based scientific application to make
+            evidence-based equine diet formulation more accessible.
+        </p>
+
+        <details class="card-details">
+            <summary></summary>
+
+            <p>
+                Using AI-assisted development, I built and deployed
+                a platform integrating a structured nutritional
+                database, an LLM-powered data-extraction pipeline,
+                and interactive scientific analysis tools.
+            </p>
+
+            <p>
+                I independently validate the underlying data and
+                calculations against scientific literature and
+                established nutritional requirements.
+            </p>
+
+            <p>
+                I continue to refine the application based on
+                customer feedback, scientific accuracy, and usability.
+            </p>
+        </details>
+
+        <p class="card-link">
+            <a href="https://www.centerlinenutritionlab.com/"
+               target="_blank" rel="noopener">
+                Explore Centerline Nutrition Lab &rarr;
+            </a>
+        </p>
+    </div>
+</article>
 
       </div>
     </div>
-  </section>
+</section>
+
 
   <section id="skills" class="section">
     <div class="container">
