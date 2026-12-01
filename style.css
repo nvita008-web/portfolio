@@ -65,7 +65,7 @@ a:focus {
 }
 
 .hero .intro {
-  max-width: 640px;
+  max-width: 1200px;
   font-size: 1.05rem;
   color: var(--gray-text);
   margin: 0 0 28px 0;
