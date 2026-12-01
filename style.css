@@ -71,19 +71,32 @@ a:focus {
   margin: 0 0 28px 0;
 }
 
+.hero .tagline {
+    margin-bottom: 8px;
+}
+
 .contact-links {
-  font-size: 0.95rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 0;
+    margin-bottom: 32px;
+    font-size: 0.9rem;
 }
 
 .contact-links a {
-  font-weight: 500;
+    color: var(--navy);
+    text-decoration: none;
+}
+
+.contact-links a:hover {
+    text-decoration: underline;
 }
 
 .contact-links .sep {
-  color: var(--gray-line);
-  margin: 0 10px;
+    color: #999;
 }
-
 /* Sections */
 
 .section {
