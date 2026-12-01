@@ -547,8 +547,8 @@ section[id] {
 
 .profile-photo {
     float: right;
-    width: 280px;
-    margin: 0 0 20px 32px;
+    width: 180px;
+    margin: 0 0 12px 24px;
 }
 
 .profile-photo img {
