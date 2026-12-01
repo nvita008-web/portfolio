@@ -454,3 +454,55 @@ body {
 .contact-links .sep {
     color: var(--navy);
 }
+
+/* Jump-to navigation */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.contact-links {
+    margin-bottom: 16px;
+}
+
+.jump-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 0;
+    margin-bottom: 24px;
+    border-top: 1px solid var(--gray-line);
+}
+
+.jump-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--gray-text);
+    margin-right: 4px;
+}
+
+.jump-links a {
+    padding: 5px 12px;
+    border: 1px solid var(--gray-line);
+    border-radius: 6px;
+    background: var(--card-bg, #ffffff);
+    color: var(--navy);
+    font-size: 0.85rem;
+    transition: background 0.2s ease;
+}
+
+.jump-links a:hover {
+    background: var(--gray-line);
+    text-decoration: none;
+}
+
+section[id] {
+    scroll-margin-top: 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
