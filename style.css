@@ -158,6 +158,13 @@ a:focus {
     margin-top: 16px;
 }
 
+.card .project-tagline {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
 /* Project cards */
 
 .card {
